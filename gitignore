@@ -1,0 +1,37 @@
+# محرمانه!) 
+.env
+*.env
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PDFs (خیلی بزرگ)
+knowledge_base/pdfs/*.pdf
+knowledge_base/pdfs/*.epub
+
+# RAG index files
+knowledge_base/index/
+*.faiss
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Backup
+*.bak
+*~

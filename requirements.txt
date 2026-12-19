@@ -1,0 +1,11 @@
+python-dotenv
+aiohttp
+requests
+groq
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+pymupdf
+pypdf
+numpy
